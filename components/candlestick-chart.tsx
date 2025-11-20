@@ -21,19 +21,38 @@ export function CandlestickChart() {
   const [selectedPeriod, setSelectedPeriod] = useState("1D")
   const periods = ["1H", "4H", "1D", "1W", "1M"]
 
+  // const priceData = [
+  //   { time: "00:00", price: 7, volume: 320 },
+  //   { time: "02:00", price: 620, volume: 450 },
+  //   { time: "04:00", price: 590, volume: 380 },
+  //   { time: "06:00", price: 680, volume: 620 },
+  //   { time: "08:00", price: 750, volume: 890 },
+  //   { time: "10:00", price: 820, volume: 1150 },
+  //   { time: "12:00", price: 880, volume: 1420 },
+  //   { time: "14:00", price: 950, volume: 1680 },
+  //   { time: "16:00", price: 700, volume: 1950 },
+  //   { time: "18:00", price: 1100, volume: 2280 },
+  //   { time: "20:00", price: 1180, volume: 2650 },
+  //   { time: "22:00", price: 2100, volume: 3100 },
+  // ]
   const priceData = [
-    { time: "00:00", price: 7, volume: 320 },
-    { time: "02:00", price: 620, volume: 450 },
-    { time: "04:00", price: 590, volume: 380 },
-    { time: "06:00", price: 680, volume: 620 },
-    { time: "08:00", price: 750, volume: 890 },
-    { time: "10:00", price: 820, volume: 1150 },
-    { time: "12:00", price: 880, volume: 1420 },
-    { time: "14:00", price: 950, volume: 1680 },
-    { time: "16:00", price: 700, volume: 1950 },
-    { time: "18:00", price: 1100, volume: 2280 },
-    { time: "20:00", price: 1180, volume: 2650 },
-    { time: "22:00", price: 2100, volume: 3100 },
+    { time: "00:00", price: 2100, volume: 1500 },
+    { time: "01:00", price: 2105, volume: 1200 },
+    { time: "02:00", price: 2102, volume: 1100 },
+    { time: "03:00", price: 2110, volume: 1300 },
+    { time: "04:00", price: 2120, volume: 1400 },
+    { time: "05:00", price: 2125, volume: 1600 },
+    { time: "06:00", price: 2130, volume: 1800 },
+    { time: "07:00", price: 2140, volume: 2000 },
+    { time: "08:00", price: 2155, volume: 2500 },
+    { time: "09:00", price: 2450, volume: 8000 },    // 开始被操盘，成交量放大
+    { time: "10:00", price: 3200, volume: 15000 },
+    { time: "11:00", price: 5000, volume: 50000 },
+    { time: "12:00", price: 15000, volume: 120000 }, // 拉升到顶点
+    { time: "13:00", price: 18000, volume: 90000 },
+    { time: "14:00", price: 22000, volume: 70000 },
+    { time: "15:00", price: 20000, volume: 50000 }, // 分仓出货，成交量仍高
+    { time: "16:00", price: 3, volume: 300000 },    // 崩盘，当日最后在 16:00 暴跌至 3，伴随巨大抛售量
   ]
 
   // 将数据分段（连续上涨或下跌）以便每段分别渲染不同颜色

@@ -3,10 +3,10 @@ import { TrendingUp, TrendingDown, Activity } from "lucide-react"
 
 export function MarketOverview() {
   const stats = [
-    { label: "大盘指数", value: "2,847.62", change: "+3.24%", trend: "up" },
-    { label: "热门饰品", value: "1,234", change: "+156", trend: "up" },
-    { label: "日均交易", value: "98,765", change: "-2.3%", trend: "down" },
-    { label: "活跃用户", value: "45,678", change: "+8.7%", trend: "up" },
+    { label: "大盘指数", value: "1135.62", change: "-27.24%", trend: "down" },
+    { label: "热门饰品", value: "678", change: "-556", trend: "down" },
+    { label: "日均交易", value: "113574", change: "+22.3%", trend: "up" },
+    { label: "活跃用户", value: "65,678", change: "+18.7%", trend: "up" },
   ]
 
   return (
